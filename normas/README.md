@@ -16,7 +16,7 @@ A tabela [`normas.csv`](normas.csv) tem uma linha por norma:
 | `sha256` | Hash do documento (do link ou da cópia local), lido entre 24 e 26/11/2026; mostra exatamente qual versão foi usada |
 | `limitacoes` | Números das limitações que usam a norma |
 
-Os links e os hashes vêm do registro de fontes da revisão do SIH no [omnisus](https://github.com/marcelaqs/omnisus) (`src/omnisus/data/dicionarios/sources/registry.json`), onde cada documento foi baixado e conferido. Linhas sem link ainda não têm cópia registrada.
+Os links e os hashes vêm do registro de fontes da revisão do SIH no [omnisus](https://github.com/raphaelfh/omnisus) (`src/omnisus/data/dicionarios/sources/registry.json`), onde cada documento foi baixado e conferido. Linhas sem link ainda não têm cópia registrada.
 
 ## Portarias de consolidação
 

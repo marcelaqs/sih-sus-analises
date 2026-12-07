@@ -17,8 +17,9 @@ Desfechos ou preditores ligados a violência, acidentes e outras causas externas
 - Começar séries de causa externa no SIH em 1998.
 - Buscar causas externas nos diagnósticos secundários.
 - Não usar o caráter de atendimento 03 a 06 como marcador de causa externa: ele deixa de fora a maior parte dos casos.
-- Os campos de CID secundário (`DIAGSEC1` em diante) entraram com a Portaria SAS/MS nº 1.324/2014, com efeitos a partir de jan/2015; antes, buscar no `DIAG_SECUN`.
+- O campo onde procurar muda em 2015. De 2008 a 2014, quase todas as AIH com diagnóstico principal S ou T trazem V a Y no `DIAG_SECUN`; desde fev/2015, no `DIAGSEC1` (campos criados pela Portaria SAS/MS nº 1.324/2014, com efeitos a partir de jan/2015). Em 2016 e 2025, o `DIAG_SECUN` não traz mais a causa externa. Jan/2015 não foi medido.
+- Só o `DIAGSEC1` foi conferido; não há medida da causa externa nos campos `DIAGSEC2` a `DIAGSEC9`.
 
 ## Fonte
 
-Portaria de Consolidação GM/MS nº 2/2017, Anexo VII; Manual Técnico Operacional do SIH; Portaria SAS/MS nº 1.324/2014, art. 3º, § 2º (ver [`../normas/`](../normas/)).
+Portaria de Consolidação GM/MS nº 2/2017, Anexo VII; Manual Técnico Operacional do SIH; Portaria SAS/MS nº 1.324/2014, art. 3º, § 2º, hoje art. 310, § 2º, da Portaria de Consolidação SAES/MS nº 1/2022 (ver [`../normas/`](../normas/)); conferência em arquivos RD de 2008 a 2025 na revisão do [omnisus](https://github.com/raphaelfh/omnisus).

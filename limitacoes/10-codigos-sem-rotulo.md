@@ -15,6 +15,8 @@ Códigos sem rótulo viram "ignorado" ou somem em agregações, e um grupo espec
 - Listar os códigos sem rótulo em cada campo antes de modelar.
 - Procurar a norma que criou o código.
 
+No omnisus, o 17 recebe desde nov/2026 o rótulo do texto da portaria, e o mapa de `ESPEC` passou a ser mantido à mão.
+
 ## Fonte
 
 Portaria SAES/MS nº 245/2020 (ver [`../normas/`](../normas/)).

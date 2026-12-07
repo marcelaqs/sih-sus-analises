@@ -4,7 +4,7 @@
 
 Portal do SIH no DATASUS: [sihd.datasus.gov.br](http://sihd.datasus.gov.br/documentos/documentos.php), com documentos do SIHD2 e do SISAIH01, notas técnicas e portarias antigas (até 2010). Substitui as páginas antigas do DATASUS como ponto de partida.
 
-Links e SHA-256 do registro de fontes do [omnisus](https://github.com/marcelaqs/omnisus).
+Links e SHA-256 do registro de fontes do [omnisus](https://github.com/raphaelfh/omnisus).
 
 | Documento | Edição | Link | SHA-256 (início) |
 | --- | --- | --- | --- |
@@ -33,6 +33,15 @@ No portal SIHD (FTP do DATASUS; navegadores atuais não abrem links FTP, ver aba
 
 Hashes calculados em 26/11/2026. A edição de set/2012 é a mesma cópia publicada na BVS-MS (mesmo SHA-256). Para baixar no Windows, use o PowerShell: `curl.exe -O <link>`.
 
+### Sistema do gestor (SIHD e SIHD2)
+
+| Documento | Link | SHA-256 (início) |
+| --- | --- | --- |
+| Manual Operacional do SIHD, versão de 19/05/2006 (arquivo do Word, sem páginas) | [Manual_SIHD_19_05_06.zip](ftp://ftp2.datasus.gov.br/public/sistemas/dsweb/SIHD/Manuais/Manual_SIHD_19_05_06.zip) | `13954d36eb2b` (ZIP) |
+| SIHD2: Manual de Operação, versão 2.40, jul/2009 | [MNL-PDOC-SIHD2-ManualOperacao-Edicao1.0.pdf](ftp://ftp2.datasus.gov.br/public/sistemas/dsweb/SIHD/Manuais/MNL-PDOC-SIHD2-ManualOperacao-Edicao1.0.pdf) | `0e6bb434e7f2` |
+
+No Manual SIHD2 2009, as páginas citadas são as impressas no rodapé, nove a menos que as do PDF.
+
 Também usados na revisão, ainda sem link registrado:
 
 - DATASUS. *Informe Técnico SIH/SUS* 2012-03.
@@ -51,4 +60,4 @@ Também usados na revisão, ainda sem link registrado:
 
 ## Dicionário
 
-- [omnisus](https://github.com/raphaelfh/omnisus) (fork da revisão: [marcelaqs/omnisus](https://github.com/marcelaqs/omnisus)): dicionário do RD em `src/omnisus/data/dicionarios/sih_aih_reduzida.yaml` e registro de fontes em `sources/registry.json`.
+- [omnisus](https://github.com/raphaelfh/omnisus) (revisão do SIH incorporada em nov/2026, PRs #240 a #244 e #284): dicionário do RD em `src/omnisus/data/dicionarios/sih_aih_reduzida.yaml` e registro de fontes em `sources/registry.json`.

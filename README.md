@@ -6,7 +6,7 @@ O Sistema de Informações Hospitalares (SIH/SUS) é uma base de faturamento. V�
 
 Este repositório reúne essas limitações, com a fonte oficial de cada uma, como base para análises epidemiológicas com o SIH (indicadores, séries históricas, estudos de associação e modelos preditivos), incluindo o artigo sobre o uso do SIH em predição no SUS.
 
-**Status:** em construção (nov/2026).
+**Status:** em construção (atualizado em dez/2026).
 
 ## Conteúdo
 
@@ -39,7 +39,7 @@ Este repositório reúne essas limitações, com a fonte oficial de cada uma, co
 
 ## Relação com o omnisus
 
-Parte destas limitações foi identificada na revisão do dicionário do SIH no [omnisus](https://github.com/raphaelfh/omnisus), feita com a Letícia. As correções do dicionário seguem por pull request no omnisus; aqui ficam as consequências para as análises epidemiológicas.
+Parte destas limitações foi identificada na revisão do dicionário do SIH no [omnisus](https://github.com/raphaelfh/omnisus), feita com a Letícia. As correções do dicionário entraram no omnisus por pull request (PRs #240 a #244 e #284, nov/2026), com conferência do Raphael; aqui ficam as consequências para as análises epidemiológicas. As notas 03, 06, 10, 12 e 14 foram atualizadas em dez/2026 com o que ele corrigiu ou mediu.
 
 ## Autoria
 

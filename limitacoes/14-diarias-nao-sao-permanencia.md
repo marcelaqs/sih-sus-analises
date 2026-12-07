@@ -4,7 +4,15 @@
 
 ## O que acontece
 
-`QT_DIARIAS` conta as diárias cobradas, que incluem o último dia quando o motivo de saída é permanência, óbito ou transferência. Nesses casos, costuma ser `DIAS_PERM` + 1.
+`QT_DIARIAS` conta as diárias cobradas. O sistema paga o último dia quando o motivo de saída é permanência, óbito ou transferência, e nesses casos o campo costuma ser `DIAS_PERM` + 1. Em São Paulo, dez/2025:
+
+| Motivo de saída | `QT_DIARIAS` = `DIAS_PERM` + 1 |
+| --- | --- |
+| Transferência | 88% |
+| Óbito | 59% |
+| Permanência | 53% |
+
+Na alta e no parto, os dois campos são iguais na maioria das AIH (77% e 99%).
 
 ## Por que importa na análise epidemiológica
 
@@ -16,4 +24,4 @@ O tempo de permanência é desfecho e preditor frequente. Usar `QT_DIARIAS` supe
 
 ## Fonte
 
-Manual Técnico Operacional do SIH, 2012, pp. 12–13.
+Manual Técnico Operacional do SIH, 2012, p. 13; conferência em arquivo RD de São Paulo na revisão do [omnisus](https://github.com/raphaelfh/omnisus).
