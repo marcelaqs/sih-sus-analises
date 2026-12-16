@@ -30,7 +30,9 @@ As duas linhas do Tocantins são do mesmo hospital, incompatível em todos os an
 
 O motivo de saída sugere mais de um mecanismo. No hospital de Goiás, 95% dos óbitos do período têm motivo 65 a 67 (óbito da mulher na AIH de parto), códigos vizinhos de 61 a 64, em que a mulher não morreu. No do Tocantins, são 2%, e a troca entre esses códigos não explica o erro.
 
-**A confirmar:** quanto da diferença vem de óbitos no SIM sem o código do estabelecimento, ou com código errado. Essas falhas reduzem a contagem do SIM e pesam mais nos excessos pequenos. Os arquivos mais recentes do SIM podem ser preliminares.
+Nos dois maiores casos, a diferença não se explica por falha no código do estabelecimento no SIM. Um único hospital tem mais óbitos obstétricos no SIH do que o estado inteiro tem de mortes maternas no SIM (causa básica no capítulo O da CID-10, residentes no estado), com ou sem código do estabelecimento: 167 contra 86 em Goiás, em 2024, e 89 contra 19 no Tocantins, em 2016. Nos três outros casos testados (BA 2018, AM 2015 e PR 2016), o total do estado é maior que o do hospital, e o teste não permite concluir.
+
+**A confirmar:** nos demais hospitais, quanto da diferença vem de óbitos no SIM sem o código do estabelecimento, ou com código errado. Essas falhas reduzem a contagem do SIM e pesam mais nos excessos pequenos. Os arquivos mais recentes do SIM podem ser preliminares.
 
 ## Por que importa na análise epidemiológica
 
