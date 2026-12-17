@@ -1,4 +1,4 @@
-# 17. Óbito registrado por engano
+# 17. Óbitos no SIH acima do possível pelo SIM
 
 **Campos:** `MORTE`, `COBRANCA`
 
@@ -15,6 +15,8 @@ Nas internações obstétricas de 2015 a 2025, comparamos os 4.953 pares de esta
 | Nordeste | 3.289 | 199 | 6,1 |
 | Sul | 930 | 39 | 4,2 |
 | Sudeste | 3.395 | 83 | 2,4 |
+
+Os estabelecimentos aparecem só por UF e ano, sem o código CNES. A nota mostra que os dados não são compatíveis com o SIM, não o motivo, e não cabe apontar hospitais num repositório público.
 
 Os cinco maiores excessos, uma linha por hospital e ano:
 
@@ -36,7 +38,7 @@ Nos dois maiores casos, a diferença não se explica por falha no código do est
 
 ## Por que importa na análise epidemiológica
 
-- O óbito materno é raro (cerca de 40 por 100 mil internações obstétricas). Poucos registros errados alteram taxas: a de 2024 no país é de 45,0 por 100 mil; sem os óbitos do hospital de Goiás, 37,4, próxima da média de 2022, 2023 e 2025 (36,9).
+- O óbito materno é raro (cerca de 40 por 100 mil internações obstétricas, nesta análise). Poucos registros errados alteram taxas: a de 2024 no país é de 45,0 por 100 mil; sem os óbitos do hospital de Goiás, 37,4, próxima da média de 2022, 2023 e 2025 (36,9).
 - O erro se concentra em poucos estabelecimentos e cria diferenças falsas entre regiões e saltos falsos em séries históricas.
 - Em modelos preditivos, altas normais entram como casos. Se o salto cai no período de teste, as métricas mudam por causa do registro.
 - As AIH com óbito indevido tendem a ter poucos procedimentos, o que distorce a comparação do cuidado recebido entre óbitos e altas.
@@ -46,9 +48,10 @@ Nos dois maiores casos, a diferença não se explica por falha no código do est
 - Antes de usar `MORTE` como desfecho, comparar com o SIM por `CODESTAB` e ano: os óbitos obstétricos do SIH não deveriam passar do total de mortes de mulheres de 10 a 49 anos. Somar o ano anterior do SIM, porque a competência do SIH pode ser posterior ao óbito ([nota 02](02-competencia-nao-e-internacao.md)).
 - Fazer a comparação para todos os estabelecimentos. Procurar só saltos no tempo não encontra o erro contínuo, como o do Tocantins.
 - Se a decisão for excluir, retirar o estabelecimento-ano inteiro, com óbitos e altas, definir a regra antes de ver a lista e relatar os resultados com e sem a exclusão.
+- O limiar de 3 óbitos acima do SIM é uma escolha, não uma regra da fonte: testar outros (por exemplo, 1 e 5) como análise de sensibilidade.
 - Não excluir óbitos só por terem poucos procedimentos: mortes rápidas ou mal registradas têm o mesmo perfil.
 - A comparação só encontra os casos impossíveis. Erros espalhados, de um ou dois por hospital, continuam nos dados e devem ser relatados como limitação.
 
 ## Fonte
 
-Análise das internações obstétricas do projeto (2015–2025), com critérios de Ranzani et al.; conferência nos arquivos do SIM de 2014 a 2025 (DATASUS, `DORES`), em 16/12/2026. Marques et al. (2024) compararam SIH e SIM por estabelecimento de 2012 a 2020, trataram coberturas acima de 100% como provável erro de registro e descreveram falhas do código do estabelecimento no SIM (ver [`../referencias/`](../referencias/)).
+Análise das internações obstétricas do projeto (2015–2025), definidas pelos critérios de Ranzani et al. (2023); conferência nos arquivos do SIM de 2014 a 2025 (DATASUS, `DORES`), em 16/12/2026. Marques et al. (2024) compararam SIH e SIM por estabelecimento de 2012 a 2020, trataram coberturas acima de 100% como provável erro de registro e descreveram falhas do código do estabelecimento no SIM (ver [`../referencias/`](../referencias/)).
