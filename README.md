@@ -22,14 +22,14 @@ Este repositório reúne essas limitações, com a fonte oficial de cada uma, co
 | --- | --- | --- |
 | 01 | [AIH não é pessoa](limitacoes/01-aih-nao-e-pessoa.md) | `N_AIH`, `IDENT` |
 | 02 | [Competência não é data de internação](limitacoes/02-competencia-nao-e-internacao.md) | `ANO_CMPT`, `MES_CMPT`, `DT_INTER`, `DT_SAIDA` |
-| 03 | [Códigos que mudam de sentido no tempo](limitacoes/03-codigos-mudam-no-tempo.md) | `COBRANCA`, `HOMONIMO`, `ESPEC` |
+| 03 | [Códigos que mudam de sentido no tempo](limitacoes/03-codigos-mudam-no-tempo.md) | `COBRANCA`, `HOMONIMO`, `ESPEC`, `CAR_INT`, `GESTOR_COD` |
 | 04 | [Óbito materno fora dos motivos 41 a 43](limitacoes/04-obito-materno-motivos.md) | `COBRANCA`, `MORTE` |
 | 05 | ["Ignorado" que não é ignorado](limitacoes/05-ignorado-falso.md) | `ETNIA`, `RACA_COR`, `SEXO` |
 | 06 | [Causa externa no diagnóstico secundário](limitacoes/06-causa-externa.md) | `DIAG_PRINC`, `DIAG_SECUN`, `DIAGSEC1` |
 | 07 | [Campos de UTI medem disponibilidade](limitacoes/07-uti-disponibilidade.md) | `UTI_MES_TO`, `MARCA_UTI` |
 | 08 | [Procedimento realizado é o faturado](limitacoes/08-procedimento-faturado.md) | `PROC_REA` |
 | 09 | [Campos sempre vazios em internações obstétricas](limitacoes/09-campos-vazios-obstetricia.md) | `VAL_SANGUE`, `VAL_UCI`, `INFEHOSP`, `GESTRISCO`, `NUM_FILHOS` |
-| 10 | [Códigos sem rótulo nas tabelas oficiais](limitacoes/10-codigos-sem-rotulo.md) | `ESPEC` |
+| 10 | [Códigos sem rótulo nas tabelas oficiais](limitacoes/10-codigos-sem-rotulo.md) | `ESPEC`, `COBRANCA`, `GESTOR_COD`, `COD_IDADE` |
 | 11 | [Causa do óbito não está no SIH](limitacoes/11-causa-do-obito.md) | `CID_MORTE`, `CID_ASSO` |
 | 12 | [Raça/cor muda de regra no tempo](limitacoes/12-raca-cor-no-tempo.md) | `RACA_COR` |
 | 13 | [Diárias de acompanhante não mostram a presença do acompanhante](limitacoes/13-diarias-acompanhante.md) | `DIAR_ACOM` |
