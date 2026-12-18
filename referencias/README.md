@@ -56,6 +56,8 @@ Também usados na revisão, ainda sem link registrado:
 
 - Cerqueira DRC et al. *Uma análise da base de dados do Sistema de Informação Hospitalar entre 2001 e 2018*. Rio de Janeiro: Ipea, 2019. [PDF](https://repositorio.ipea.gov.br/bitstream/11058/9409/1/Uma_analise_da_base_de_dados_do_sistema_de_informacao_hospitalar.pdf)
 - Fiocruz/ICICT, PCDaS. [Documentação técnica do SIH](https://pcdas.icict.fiocruz.br/wp-content/uploads/2023/08/documentacao_SIH_2.html).
+- Marques JA, Domingues RMSM, Dias MAB, Coeli CM, Pinheiro RS, Saraceni V. Predictive factors for recording the death of women of childbearing age in the Hospital Information System (SIH/SUS), Brazil, 2012–2020. *Rev Bras Epidemiol*. 2024;27:e240051. [SciELO](https://scielosp.org/article/rbepid/2024.v27/e240051)
+- Ranzani OT, Marinho MF, Bierrenbach AL. Utilidade do Sistema de Informação Hospitalar na vigilância da mortalidade materna no Brasil. *Rev Bras Epidemiol*. 2023;26:e230007. [SciELO](https://scielosp.org/article/rbepid/2023.v26/e230007/pt)
 - Saldanha R. *Sistemas de Informação em Saúde no Brasil* (panorama dos sistemas).
 
 ## Dicionário
