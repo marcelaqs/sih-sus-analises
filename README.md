@@ -36,6 +36,7 @@ Este repositório reúne essas limitações, com a fonte oficial de cada uma, co
 | 14 | [Diárias cobradas não são tempo de permanência](limitacoes/14-diarias-nao-sao-permanencia.md) | `QT_DIARIAS`, `DIAS_PERM` |
 | 15 | [Diagnóstico sem crítica de compatibilidade com o procedimento](limitacoes/15-diagnostico-sem-critica.md) | `DIAG_PRINC`, `PROC_REA` |
 | 16 | [Tabela de procedimentos muda em 2008](limitacoes/16-tabela-procedimentos-2008.md) | `PROC_REA`, `PROC_SOLIC` |
+| 17 | [Óbitos maternos no SIH acima do possível pelo SIM](limitacoes/17-obitos-acima-do-sim.md) | `MORTE`, `COBRANCA` |
 
 ## Relação com o omnisus
 
