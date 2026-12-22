@@ -46,6 +46,8 @@ Parte destas limitações foi identificada na revisão do dicionário do SIH no 
 
 Marcela Quaresma Soares, LABDAPS, Faculdade de Saúde Pública da USP.
 
+> O presente trabalho faz parte do projeto de pós-doutorado de Marcela Quaresma Soares e foi realizado com apoio da Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP), Brasil. Processo nº 2024/07552-3.
+
 ## Licença
 
 Textos e tabelas: [CC BY 4.0](LICENSE). Documentos oficiais em `normas/` são públicos.
