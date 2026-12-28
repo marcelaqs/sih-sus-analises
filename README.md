@@ -40,7 +40,7 @@ Este repositório reúne essas limitações, com a fonte oficial de cada uma, co
 
 ## Relação com o omnisus
 
-Parte destas limitações foi identificada na revisão do dicionário do SIH no [omnisus](https://github.com/raphaelfh/omnisus), feita com a Letícia. As correções do dicionário entraram no omnisus por pull request (PRs #240 a #244 e #284, nov/2026), com conferência do Raphael; aqui ficam as consequências para as análises epidemiológicas. As notas 03, 06, 10, 12 e 14 foram atualizadas em dez/2026 com o que ele corrigiu ou mediu.
+Parte destas limitações foi identificada na revisão do dicionário do SIH no [omnisus](https://github.com/raphaelfh/omnisus), feita com a Letícia. As correções do dicionário entraram no omnisus por pull request (PRs #240 a #244 e #284, nov/2026), com conferência do Raphael; aqui ficam as consequências para as análises epidemiológicas. As notas 03, 06, 10, 12 e 14 foram atualizadas em dez/2026 com o que ele corrigiu ou mediu. O que a revisão mediu nos arquivos de 1992 a 2007 (issues #305 e #306) está incorporado no omnisus desde a versão 0.5.5, de 20/12/2026.
 
 ## Autoria
 

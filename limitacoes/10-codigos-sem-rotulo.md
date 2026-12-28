@@ -23,7 +23,7 @@ Códigos sem rótulo viram "ignorado" ou somem em agregações, e um grupo espec
 - Procurar a norma que criou o código.
 - Para `COD_IDADE`, ler a unidade junto com `IDADE` (a idade em anos, meses ou dias), em vez de decodificar o campo sozinho.
 
-No omnisus, o 17 recebe desde nov/2026 o rótulo do texto da portaria, e o mapa de `ESPEC` passou a ser mantido à mão. Os casos de `COBRANCA`, `GESTOR_COD` e `COD_IDADE` foram medidos na revisão do omnisus (issue #306, dez/2026).
+No omnisus, o 17 recebe desde nov/2026 o rótulo do texto da portaria, e o mapa de `ESPEC` passou a ser mantido à mão. Os casos de `COBRANCA`, `GESTOR_COD` e `COD_IDADE` foram medidos na revisão do omnisus (issues #305 e #306) e o resultado está incorporado desde a versão 0.5.5 (20/12/2026): `COBRANCA` de 1992 a 2007 ganhou o mapa do `COBRDETS.CNV` da época; `GESTOR_COD` ganhou o mapa do `AUTORIZ.CNV` para 1998-2007 e o do `LIBGESTOR.dbf` para 2008 em diante; `COD_IDADE` de 1992 a 2007 continua sem mapa, com o motivo registrado no dicionário.
 
 ## Fonte
 
